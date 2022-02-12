@@ -1,1 +1,1 @@
-Welcome to the fancywm-issues wiki!
+Welcome to the FancyWM wiki!
