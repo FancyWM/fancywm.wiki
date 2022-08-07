@@ -33,6 +33,10 @@ Try using the Refresh Workspace keybinding (default keybinding: **[F5]**). If th
 
 You can enable floating mode for that window (default keybinding: **[F]**).
 
+## Seeing "No active window" when I try to tile a window!
+
+If tiling fails for a specific application, this might be because the application was run in Administrator mode. For FancyWM to be able to manage these applications, it too has to be run as an administrator. Use the "Run with administrator privileges" option in FancyWM Settings > General.
+
 ## Feature X isn't working!
 
 Please, take the time to [open an issue](https://github.com/veselink1/fancywm-issues/issues), so that it can be fixed.
