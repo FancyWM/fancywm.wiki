@@ -1,3 +1,5 @@
+# User's Guide
+
 FancyWM is a dynamic tiling window manager for Windows. It runs as a process in the background, listens to windowing events, and applies its own logic to position them on the screen.
 
 ## Keybindings
