@@ -1,5 +1,5 @@
 ## Config file
-The configuration file used by FancyWM is `settings.json` found in `%localappdata%\Packages\2203VeselinKaraganev.FancyWM_9x2ndwrcmyd2c\LocalCache\Roaming\FancyWM`. Any change to the application settings is immediately written to that file. Users should only edit the file whilst FancyWM is *not running*. 
+The configuration file used by FancyWM is `settings.json` found in `%localappdata%\Packages\2203VeselinKaraganev.FancyWM_9x2ndwrcmyd2c\LocalCache\Roaming\FancyWM` (Store install) or `%AppData%\FancyWM`. Any change to the application settings is immediately written to that file. Users should only edit the file whilst FancyWM is *not running*. 
 ## Default config file
 ```json
 {
